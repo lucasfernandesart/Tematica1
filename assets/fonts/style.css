@@ -1,0 +1,10 @@
+@font-face {
+   font-family: 'CodecWarm-ExtraBold';
+   font-display: swap;
+   src: url('CodecWarm-ExtraBold/font.ttf');
+}
+@font-face {
+   font-family: 'CodecWarm-Regular';
+   font-display: swap;
+   src: url('CodecWarm-Regular/font.ttf');
+}
